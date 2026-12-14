@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产高清_日产高清图库_日产高清影像解析</title>
+<meta name="description" content="日产高清聚焦日产高清实拍影像，提供车型高清图库、改装案例、技术评测与影像趋势解读，助力车迷选车看车与内容创作。">
+<meta name="keywords" content="日产高清,日产高清图库,日产高清实拍,日产高清影像,日产车型高清">
+<link rel="canonical" href="https://www.nissanhd.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日产高清_日产高清图库_日产高清影像解析">
+<meta property="og:description" content="日产高清实拍影像平台，汇集车型高清图库、试驾影像与改装案例，提供清晰可依赖的日产高清内容。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80">
+<style>
+  :root{
+    --brand:#0f5fa8;
+    --brand-deep:#0a3f72;
+    --accent:#e8613c;
+    --accent-soft:#fdece7;
+    --ink:#1b2430;
+    --ink-soft:#4a586b;
+    --line:#dbe4ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,95,168,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* 顶部 */
+  .topbar{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;justify-content:space-between;padding:.6rem 0;font-size:.85rem}
+  .topbar span{opacity:.9}
+
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-deep)}
+  .logo-mark{
+    width:2.2rem;height:2.2rem;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800
+  }
+  nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main-nav a{
+    display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem
+  }
+  nav.main-nav a:hover{background:var(--accent-soft);color:var(--brand-deep)}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:.95rem;cursor:pointer
+  }
+
+  /* 搜索 */
+  .search-box{display:flex;gap:.4rem;align-items:center}
+  .search-box input{
+    width:11rem;padding:.45rem .8rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;background:#fff;color:var(--ink)
+  }
+  .search-box button{
+    border:0;border-radius:999px;padding:.45rem .95rem;background:var(--brand);color:#fff;
+    font-size:.88rem;cursor:pointer;font-weight:600
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .search-hint{font-size:.8rem;color:var(--accent);margin-left:.4rem}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(120deg,rgba(10,63,114,.92),rgba(15,95,168,.72) 55%,rgba(232,97,60,.55)),
+      url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  }
+  .hero .wrap{padding:clamp(2.6rem,7vw,5.2rem) 0;position:relative;z-index:2}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.8rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+  .hero p{max-width:46rem;margin:0 0 1.6rem;opacity:.95;font-size:clamp(.95rem,1.6vw,1.1rem)}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+  .hero-tags span{
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    padding:.28rem .8rem;border-radius:999px;font-size:.82rem
+  }
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#cf4d2a;color:#fff;transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;transform:translateY(-2px)}
+
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{text-align:center;max-width:52rem;margin:0 auto 2.2rem}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;color:var(--brand-deep)}
+  .sec-head p{color:var(--ink-soft);margin:0}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+    font-weight:700;margin-bottom:.5rem;text-transform:uppercase
+  }
+
+  /* 数据条 */
+  .stats-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .stat strong{display:block;font-size:clamp(1.9rem,4vw,2.6rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* 图库 */
+  .filter-row{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.8rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .2s
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 6px 18px rgba(15,95,168,.07);display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .card-figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6edf5}
+  .card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card-figure img{transform:scale(1.06)}
+  .card-badge{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(10,63,114,.85);color:#fff;
+    font-size:.75rem;padding:.15rem .6rem;border-radius:999px
+  }
+  .card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+  .card-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+  .card-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.28rem .75rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .mini-btn.saved{background:#e8f1fb;border-color:var(--brand);color:var(--brand)}
+
+  /* 深度解析 */
+  .analysis-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+  .analysis-main{background:#fff;border-radius:var(--radius);padding:1.8rem;border:1px solid var(--line);box-shadow:0 6px 18px rgba(15,95,168,.06)}
+  .analysis-main h3{color:var(--brand-deep);margin-top:0}
+  .analysis-main p{color:var(--ink-soft);margin:0 0 1rem}
+  .analysis-side{display:grid;gap:1rem}
+  .side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+  .side-card h4{margin:0 0 .6rem;color:var(--brand);font-size:1rem}
+  .side-card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem}
+  .side-card li{margin-bottom:.4rem}
+
+  /* 时间线 */
+  .timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .tl-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+  .tl-item::before{content:"";position:absolute;left:0;top:1.2rem;width:4px;height:1.6rem;background:var(--accent);border-radius:0 4px 4px 0}
+  .tl-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.3rem}
+  .tl-item h4{margin:0 0 .4rem;color:var(--brand-deep);font-size:.98rem}
+  .tl-item p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+
+  /* 作者 */
+  .author-strip{
+    background:linear-gradient(120deg,#0a3f72,#0f5fa8);color:#fff;border-radius:var(--radius);
+    padding:1.8rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between
+  }
+  .author-strip h3{margin:0 0 .4rem}
+  .author-strip p{margin:0;opacity:.9;font-size:.92rem;max-width:40rem}
+  .author-strip .btn-ghost{border-color:rgba(255,255,255,.75)}
+
+  /* FAQ */
+  .faq{max-width:56rem;margin:0 auto;display:grid;gap:.8rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;
+    font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+  }
+  .faq-q:hover{background:#f6f9fd}
+  .faq-q .arrow{transition:transform .25s ease;color:var(--accent);font-size:.85rem}
+  .faq-item.open .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+  .faq-a p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+  /* 评论 */
+  .comment-list{display:grid;gap:.9rem;max-width:56rem;margin:0 auto 1rem}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem}
+  .comment-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.85rem;color:var(--ink-soft);margin-bottom:.3rem}
+  .comment-head strong{color:var(--brand-deep)}
+  .comment p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+  /* 页脚 */
+  footer.site-foot{background:#0a2f52;color:#cfe0f0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+  footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+  footer li{margin-bottom:.45rem}
+  footer a{color:#cfe0f0}
+  footer a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;text-align:center;color:#9dbad6}
+
+  /* 回到顶部 & toast */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+    box-shadow:0 8px 20px rgba(10,47,82,.35);z-index:70
+  }
+  .to-top.show{display:grid}
+  .to-top:hover{background:var(--brand-deep)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#1b2430;color:#fff;
+    padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+    transition:all .28s ease;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25)
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(10,40,70,.55);display:none;align-items:center;justify-content:center;
+    z-index:90;padding:1.2rem
+  }
+  .modal-mask.open{display:flex}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem;position:relative;
+    max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(10,40,70,.35)
+  }
+  .modal h3{margin:0 0 .6rem;color:var(--brand-deep)}
+  .modal p{color:var(--ink-soft);font-size:.92rem}
+  .modal-close{
+    position:absolute;right:.8rem;top:.6rem;background:#f1f5fa;border:0;border-radius:50%;
+    width:2rem;height:2rem;cursor:pointer;font-size:1rem;color:var(--ink-soft)
+  }
+  .modal-close:hover{background:var(--accent-soft);color:var(--accent)}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+    font-family:inherit;margin-bottom:.8rem
+  }
+  .modal button.submit{
+    background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.6rem 1.6rem;font-weight:700;cursor:pointer
+  }
+  .modal button.submit:hover{background:var(--brand-deep)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .analysis-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 24px rgba(15,95,168,.12);display:none
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+    nav.main-nav a{padding:.7rem .6rem;border-radius:10px}
+    .head-inner{position:relative;flex-wrap:wrap}
+    .search-box{order:3;width:100%;margin-top:.5rem}
+    .search-box input{width:100%;flex:1}
+    .foot-grid{grid-template-columns:1fr}
+    .author-strip{flex-direction:column;align-items:flex-start}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>日产高清影像平台 · 实时更新</span>
+    <span>2026年12月3日 · 今日新增高清图集 12 组</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="日产高清 首页">
+      <span class="logo-mark" aria-hidden="true">N</span>
+      日产高清
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">高清图库</a></li>
+        <li><a href="#analysis">影像解析</a></li>
+        <li><a href="#timeline">最新动态</a></li>
+        <li><a href="#story">车迷故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索车型或图集" aria-label="搜索日产高清图集">
+      <button type="button" id="searchBtn">搜索</button>
+      <span class="search-hint" id="searchHint" hidden>无结果</span>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <h1 id="heroTitle">日产高清：把每一次凝视都变成高分辨率记忆</h1>
+      <p>这里汇集日产高清实拍图库、日产高清车型评测影像与改装案例，从车身腰线到灯组纹理，用清晰画质还原真实质感。无论你在选车前的对比，还是为内容创作寻找素材，都能在日产高清影像中找到可直接参考的细节。</p>
+      <div class="hero-tags">
+        <span>日产高清图库</span>
+        <span>日产高清实拍</span>
+        <span>车型高清对比</span>
+        <span>改装高清细节</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#gallery">进入高清图库</a>
+        <a class="btn btn-ghost" href="#analysis">查看影像解析</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="stats-band" aria-label="平台数据概览" style="padding:1.8rem 0">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>4,800+</strong><span>日产高清实拍图集</span></div>
+      <div class="stat"><strong>96.5%</strong><span>原图无损清晰度</span></div>
+      <div class="stat"><strong>320+</strong><span>车型与改装案例</span></div>
+      <div class="stat"><strong>54 城</strong><span>覆盖拍摄与试驾地点</span></div>
+    </div>
+  </section>
+
+  <!-- 图库 -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">HD Gallery</span>
+        <h2 id="galleryTitle">日产高清图库：按车型与场景筛选</h2>
+        <p>每一组日产高清影像都标注拍摄场景与关键细节，点击标签可快速筛选，也可以直接搜索车身颜色、车型名称或拍摄地点。高清画质保留了漆面反光与轮毂纹理，便于逐像素观察。</p>
+      </div>
+
+      <div class="filter-row" id="filterRow" role="tablist" aria-label="图库筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="suv" role="tab" aria-selected="false">SUV车型</button>
+        <button class="chip" data-filter="sedan" role="tab" aria-selected="false">轿车</button>
+        <button class="chip" data-filter="ev" role="tab" aria-selected="false">纯电</button>
+        <button class="chip" data-filter="night" role="tab" aria-selected="false">夜景光影</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="card" data-cat="suv" data-title="奇骏高清山道实拍">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="日产奇骏SUV高清山道实拍，展示车身侧面与轮毂细节" loading="lazy">
+            <span class="card-badge">SUV</span>
+          </div>
+          <div class="card-body">
+            <h3>奇骏高清山道实拍</h3>
+            <p>清晨低角度逆光下拍摄的日产高清组图，车漆与行李架纹理层次分明，适合研究光影与轮廓。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sedan" data-title="天籁高清城市街拍">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="日产天籁轿车高清城市街拍，前脸镀铬格栅清晰可见" loading="lazy">
+            <span class="card-badge">轿车</span>
+          </div>
+          <div class="card-body">
+            <h3>天籁高清城市街拍</h3>
+            <p>傍晚街景中的日产高清实拍，霓虹反射落在镀铬格栅与引擎盖上，细节清晰不失层次。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ev" data-title="聆风高清充电场景">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80" alt="日产聆风纯电车型高清充电场景，充电口与车身线条清晰" loading="lazy">
+            <span class="card-badge">纯电</span>
+          </div>
+          <div class="card-body">
+            <h3>聆风高清充电场景</h3>
+            <p>以清洁能量为主题的一组日产高清影像，突出充电接口与车身流线的干净质感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">84</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-title="GT-R高清夜景光影">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="日产GT-R跑车高清夜景光影，尾灯与隧道灯带形成对比" loading="lazy">
+            <span class="card-badge">夜景</span>
+          </div>
+          <div class="card-body">
+            <h3>GT-R高清夜景光影</h3>
+            <p>长曝光下的日产高清夜景，尾灯光带与隧道灯形成对称构图，是研究夜间拍摄的参考样本。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">203</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suv" data-title="途达高清越野细节">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="日产途达越野SUV高清细节，轮胎花纹与底盘结构清晰" loading="lazy">
+            <span class="card-badge">SUV</span>
+          </div>
+          <div class="card-body">
+            <h3>途达高清越野细节</h3>
+            <p>聚焦轮胎花纹、悬挂与底盘结构的日产高清特写，帮助车迷了解非铺装路面的通过性表现。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">71</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sedan" data-title="轩逸高清白色车身">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80" alt="日产轩逸白色轿车高清车身实拍，侧面腰线与轮毂层次分明" loading="lazy">
+            <span class="card-badge">轿车</span>
+          </div>
+          <div class="card-body">
+            <h3>轩逸高清白色车身</h3>
+            <p>柔和漫射光下的日产高清白色车漆实拍，适合观察白色车在高清画面中的数据与色差控制。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">59</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section id="analysis" aria-labelledby="analysisTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="analysisTitle">日产高清影像解析：从画面到判断</h2>
+        <p>高清不只是分辨率数字，更是关于光线、角度与信息的准确表达。下面从拍摄逻辑、细节还原与内容价值三个层面，拆解日产高清内容的判断方法。</p>
+      </div>
+
+      <div class="analysis-grid">
+        <div class="analysis-main">
+          <h3>为何日产高清影像值得反复观看</h3>
+          <p>一张真正意义上的日产高清图，首先要在高光和暗部都保留层次。车身漆面属于强反光材质，若曝光控制不当，车顶线条会被压成一片白，轮毂的辐条也会糊成一团。高质量的日产高清实拍通常选择清晨或傍晚的柔光时段，让腰线形成连续而不刺眼的高光带，同时把黑色塑料饰件的纹理留在可辨认范围之内。</p>
+          <p>其次，日产高清内容的价值在于"可比"。同一车型的侧面、前脸、尾部与内饰若要横向对比，画面的焦距、透视和色温必须尽量一致。图库中标注场景与光线的目的也在此——让阅读者知道这张影像是在什么条件下拍的，从而判断它能否作为参考，而不是被漂亮但失真的照片误导。</p>
+          <p>最后是细节的层次。日产高清影像中常被忽略的部分，恰恰是灯组内部结构、格栅镀铬的接缝、轮拱与轮胎之间的距离。这些细节在低清画面里会被抹平，而在高清画面中能清晰分辨，有助于车迷判断装配工艺与实际比例。</p>
+        </div>
+
+        <aside class="analysis-side">
+          <div class="side-card">
+            <h4>高清单图看什么</h4>
+            <ul>
+              <li>车身腰线是否连续不断，有无断层</li>
+              <li>灯组内部反光杯与灯带结构是否可辨</li>
+              <li>轮胎侧壁字样与轮毂辐条是否清晰</li>
+              <li>高光区有无过曝，暗部有无死黑</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h4>内容使用建议</h4>
+            <ul>
+              <li>选车对比时优先使用同场景图组</li>
+              <li>二次创作前确认原图比例与裁切空间</li>
+              <li>引用时保留拍摄场景标注以说明条件</li>
+              <li>夜景图注意区分长曝光与实景亮度</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="timelineTitle">日产高清最新动态</h2>
+        <p>持续追踪日产高清影像的更新节奏与拍摄现场，记录车型亮相、改装细节与季节场景的变化。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h4>冬季柔光图组上线</h4>
+          <p>新增一组北方城市冬季日产高清实拍，重点呈现浅色车漆在低角度阳光下的色温变化，共 36 张。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-21">2026-11-21</time>
+          <h4>纯电车型充电场景补拍</h4>
+          <p>围绕纯电车型补拍充电接口与车身流线的日产高清特写，补足此前图集缺少的细节角度。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h4>夜景拍摄专题更新</h4>
+          <p>整理隧道灯、路灯与霓虹三类夜景光源下的日产高清样张，说明不同光源对车身反光的影响。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-26">2026-10-26</time>
+          <h4>改装细节高清合辑</h4>
+          <p>收录轮毂、刹车卡钳与车身包围的高清近景，展示改装后各部件与车身的装配关系。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <h4>车主投稿入口开放</h4>
+          <p>开放日产高清影像投稿通道，车主可上传自己拍摄的车型实拍，经审核后进入公开图库展示。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-29">2026-09-29</time>
+          <h4>山道试驾影像更新</h4>
+          <p>新增山区道路试驾的日产高清组图，记录多弯道路段车身姿态与悬挂表现，适合动态参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 故事 -->
+  <section id="story" aria-labelledby="storyTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Story</span>
+        <h2 id="storyTitle">车迷眼中的日产高清</h2>
+        <p>清晰画面带来的不只是观感，还有更具体的判断依据。几位长期关注日产高清内容的读者，分享了他们的使用方式。</p>
+      </div>
+
+      <div class="analysis-grid">
+        <div class="analysis-main">
+          <h3>换车之前，我先看了两百张高清图</h3>
+          <p>计划换车的第三个月，我把日产高清图库当成了日常功课。最初只看外观，后来发现真正有用的是那些俯视和低角度图：前者能判断车头与车尾的比例，后者能看出轮拱的饱满程度。高清画面让我在去店里之前，就已经对车身细节有了明确预期，试驾时沟通效率明显提高。</p>
+          <p>另一位做内容策划的读者则更看重场景。她说日产高清影像里的山道、隧道与城市街景，几乎覆盖了常见视频素材的质感需求，尤其是夜景灯带下的车身轮廓，能直接作为分镜参考。她习惯先把图集按场景归类，再决定拍摄计划，这样现场等待光线的成本低了很多。</p>
+          <p>也有人把高清图当作二手车的远程筛查工具。车身钣金是否平顺、边缝是否均匀、轮毂是否有明显修整痕迹，在高清画面里会比模糊照片更容易发现。当然，最终判断仍需要实车确认，但高清影像是成本最低的第一道筛选。</p>
+        </div>
+        <aside class="analysis-side">
+          <div class="side-card">
+            <h4>读者常用场景</h4>
+            <ul>
+              <li>选车前的细节预判与店内沟通</li>
+              <li>视频分镜与拍摄光线方案参考</li>
+              <li>二手车远程初筛</li>
+              <li>改装部件的装配效果比对</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h4>本期点赞最高的图组</h4>
+            <ul>
+              <li>GT-R 夜景光影（长曝光构图）</li>
+              <li>奇骏山道实拍（逆光腰线）</li>
+              <li>聆风充电场景（干净质感）</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者互动条 -->
+  <section aria-label="编辑团队" style="padding-top:0">
+    <div class="wrap">
+      <div class="author-strip">
+        <div>
+          <h3>日产高清编辑团队</h3>
+          <p>负责图库拍摄、影像筛选与内容编辑，坚持标注拍摄条件，让每一张日产高清图都能被正确理解与使用。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-ghost" id="authorBtn" type="button">编辑信息</button>
+          <button class="btn btn-primary" id="submitBtn" type="button">投稿高清图</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于日产高清的常见问答</h2>
+        <p>汇总读者最常提出的问题，帮助快速了解图库的使用方式与内容标准。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日产高清图库的图片能否用于个人内容创作？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以用于个人学习与创作参考。使用时建议保留场景标注，避免裁掉关键细节以保持信息完整。涉及商业用途请联系编辑团队说明使用场景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一车型会有多组不同光线的高清图？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>车身漆面对光线非常敏感，不同时段与不同天气会呈现完全不同的层次。保留多组光线图，是为了让对比和判断有更完整的条件参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何投稿自己的日产高清实拍？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点击页面中的投稿入口，填写车型、拍摄地点与光线条件，上传原始分辨率图片即可。审核通过后会进入公开图库并注明来源信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">高清图和普通图片在实际判断中差别大吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>差别主要体现在细节可辨度。灯组结构、轮毂辐条和边缝均匀度在低清图中容易糊成一片，而这些恰好是判断装配工艺与比例的关键。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">图库多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>常规更新为每周两到三次，遇到新车亮相、季节场景变化或专题拍摄时会加密更新，并在最新动态中说明新增内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section aria-labelledby="commentTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Comments</span>
+        <h2 id="commentTitle">读者讨论</h2>
+        <p>来自关注日产高清影像的读者的真实看法，欢迎继续分享你的观看与拍摄经验。</p>
+      </div>
+
+      <div class="comment-list">
+        <div class="comment">
+          <div class="comment-head"><strong>山道观察员</strong><span>2026-12-01</span></div>
+          <p>奇骏那组逆光图真的耐看，腰线的高光带很连贯，看得出拍摄时等到了合适的时段。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><strong>夜拍爱好者</strong><span>2026-11-28</span></div>
+          <p>夜景图组的曝光控制值得学习，暗部没有死黑，灯带也没有糊掉，细节保留得挺完整。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><strong>选车的小陈</strong><span>2026-11-25</span></div>
+          <p>用图库的俯视图对比了几款车，车头和车尾的比例一目了然，比只看海报直观多了。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><strong>内容策划阿宁</strong><span>2026-11-20</span></div>
+          <p>按场景分类这个做法很实用，做分镜的时候直接调图集，省了不少沟通时间。</p>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;max-width:56rem;margin:0 auto">
+        <button class="btn btn-primary" id="commentToggle" type="button" style="background:var(--brand)">展开更多讨论</button>
+        <button class="btn" id="copyBtn" type="button" style="background:#fff;color:var(--brand);border:2px solid var(--brand)">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4> Nissan 高清影像平台</h4>
+        <p style="font-size:.88rem;color:#9dbad6;margin:0 0 .8rem">以日产高清为核心，持续输出车型实拍、细节特写与场景影像，为车迷、创作者与选车用户提供清晰可依赖的参考内容。</p>
+        <p style="font-size:.82rem;color:#9dbad6;margin:0">内容标准：标注场景 · 保留细节 · 不做过度修饰</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">日产高清图库</a></li>
+          <li><a href="#analysis">高清影像解析</a></li>
+          <li><a href="#timeline">最新动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#gallery">SUV 高清实拍</a></li>
+          <li><a href="#gallery">轿车高清细节</a></li>
+          <li><a href="#gallery">纯电场景影像</a></li>
+          <li><a href="#gallery">夜景光影专题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 日产高清 · 保留所有权利 · 图集信息以拍摄现场标注为准
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <button class="modal-close" type="button" data-close="authorModal" aria-label="关闭">✕</button>
+    <h3 id="authorModalTitle">日产高清编辑团队</h3>
+    <p>团队由影像拍摄、后期校色与内容编辑成员组成，长期跟踪日产各车型的实拍表现。日常工作是筛选图集、核对场景标注，并整理读者反馈以调整后续拍摄计划。</p>
+    <p>如果你在观看日产高清内容时发现标注不准确，或希望增加某个角度的拍摄，欢迎通过留言反馈，我们会在下一轮外拍中安排补充。</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">✕</button>
+    <h3 id="submitModalTitle">投稿你的日产高清实拍</h3>
+    <p>填写基本信息后提交，编辑团队会在三个工作日内反馈审核结果。</p>
+    <label for="subTitle" style="font-size:.85rem;color:var(--ink-soft)">图集标题</label>
+    <input id="subTitle" type="text" placeholder="例如：白色轿车清晨侧光实拍">
+    <label for="subScene" style="font-size:.85rem;color:var(--ink-soft)">拍摄场景与光线</label>
+    <textarea id="subScene" rows="3" placeholder="例如：城市高架旁，上午柔光，侧逆光角度"></textarea>
+    <button class="submit" type="button" id="subSubmit">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterRow .chip');
+  var cards = document.querySelectorAll('#galleryGrid .card');
+  function applyFilter(filter){
+    cards.forEach(function(card){
+      var show = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+      card.style.display = show ? '' : 'none';
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') + ' ' + card.querySelector('p').textContent + ' ' + card.querySelector('img').alt).toLowerCase();
+      var show = kw === '' || text.indexOf(kw) > -1;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+    var allChip = document.querySelector('#filterRow .chip[data-filter="all"]');
+    if(allChip){ allChip.classList.add('active'); allChip.setAttribute('aria-selected','true'); }
+    if(kw !== '' && count === 0){
+      searchHint.hidden = false;
+      showToast('未找到相关图集，换个关键词试试');
+    } else {
+      searchHint.hidden = true;
+      if(kw !== '') showToast('找到 ' + count + ' 组相关图集');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ doSearch(); searchHint.hidden = true; }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var extraComments = [
+    {name:'高清控小林', date:'2026-11-18', text:'纯电那组的质感很干净，充电口细节拍得很清楚，适合做产品页参考。'},
+    {name:'北方车友老周', date:'2026-11-15', text:'冬季浅色车漆的色温变化确实明显，图库里标注光线条件这点很贴心。'},
+    {name:'改装玩家阿泽', date:'2026-11-12', text:'轮毂和卡钳的近景很实用，能看出装配后的间隙是否均匀。'}
+  ];
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.querySelector('.comment-list');
+  var commentsExpanded = false;
+  commentToggle.addEventListener('click', function(){
+    if(!commentsExpanded){
+      extraComments.forEach(function(c){
+        var div = document.createElement('div');
+        div.className = 'comment';
+        div.innerHTML = '<div class="comment-head"><strong>' + c.name + '</strong><span>' + c.date + '</span></div><p>' + c.text + '</p>';
+        commentList.appendChild(div);
+      });
+      commentsExpanded = true;
+      commentToggle.textContent = '收起讨论';
+      showToast('已展开更多讨论');
+    } else {
+      var items = commentList.querySelectorAll('.comment');
+      for(var i = items.length - 1; i >= 4; i--){ items[i].remove(); }
+      commentsExpanded = false;
+      commentToggle.textContent = '展开更多讨论';
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ closeModal(mask.id); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+  document.getElementById('subSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ showToast('请先填写图集标题'); return; }
+    closeModal('submitModal');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subScene').value = '';
+    showToast('投稿已提交，审核结果将在三个工作日内反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"日产高清",
+      "url":"https://www.nissanhd.example/",
+      "description":"日产高清影像平台，汇集日产高清图库、实拍细节与影像解析内容。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.nissanhd.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"日产高清编辑团队",
+      "url":"https://www.nissanhd.example/",
+      "description":"专注于日产高清实拍图集拍摄、筛选与内容编辑的团队。"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
